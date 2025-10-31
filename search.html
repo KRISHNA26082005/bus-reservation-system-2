@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Search Buses</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <header><h1>Search Buses</h1></header>
+  <section class="card">
+    <form id="searchForm" action="php/search_bus.php" method="post">
+      <input name="source" placeholder="Source" required>
+      <input name="destination" placeholder="Destination" required>
+      <input name="travel_date" type="date" required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="results"></div>
+  </section>
+</body>
+</html>
